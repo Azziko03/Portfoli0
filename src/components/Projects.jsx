@@ -8,8 +8,8 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: 'E-commerce Dashboard',
-      description: 'A comprehensive dashboard for e-commerce analytics with real-time data visualization.',
+      title: 'Панель управления E-commerce',
+      description: 'Комплексная панель для аналитики электронной коммерции с визуализацией данных в реальном времени.',
       tags: ['React', 'Redux', 'Chart.js'],
       image: 'https://via.placeholder.com/600x400/2563eb/ffffff?text=Project+1',
       demoUrl: '#',
@@ -17,8 +17,8 @@ const Projects = () => {
     },
     {
       id: 2,
-      title: 'Task Management App',
-      description: 'A collaborative task management application with drag-and-drop functionality.',
+      title: 'Приложение для управления задачами',
+      description: 'Коллаборативное приложение для управления задачами с функцией перетаскивания.',
       tags: ['Vue.js', 'Vuex', 'Firebase'],
       image: 'https://via.placeholder.com/600x400/1e40af/ffffff?text=Project+2',
       demoUrl: '#',
@@ -26,8 +26,8 @@ const Projects = () => {
     },
     {
       id: 3,
-      title: 'Weather Forecast App',
-      description: 'A responsive weather application with location-based forecasts and interactive maps.',
+      title: 'Приложение прогноза погоды',
+      description: 'Адаптивное приложение погоды с прогнозами на основе местоположения и интерактивными картами.',
       tags: ['React', 'API', 'Geolocation'],
       image: 'https://via.placeholder.com/600x400/3b82f6/ffffff?text=Project+3',
       demoUrl: '#',
@@ -35,16 +35,16 @@ const Projects = () => {
     }
   ];
 
-  const tags = ['all', 'React', 'Vue.js', 'API', 'Firebase'];
+  const tags = ['все', 'React', 'Vue.js', 'API', 'Firebase'];
 
-  const filteredProjects = filter === 'all' 
+  const filteredProjects = filter === 'все' 
     ? projects 
     : projects.filter(project => project.tags.includes(filter));
 
   return (
     <section id="projects" className="projects section">
       <div className="container">
-        <h2 className="section-title">My Projects</h2>
+        <h2 className="section-title">Мои проекты</h2>
         
         <div className="projects-filter">
           {tags.map((tag, index) => (

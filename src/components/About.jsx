@@ -14,26 +14,26 @@ const About = () => {
   return (
     <section id="about" className="about section">
       <div className="container">
-        <h2 className="section-title">About Me</h2>
+        <h2 className="section-title">Обо мне</h2>
         <div className="about-content">
           <div className="about-text">
             <p>
-              I'm a passionate frontend developer with 3+ years of experience creating modern, 
-              responsive web applications. I specialize in React and Vue.js, with a strong focus 
-              on performance, accessibility, and user experience.
+              Я страстный frontend разработчик с более чем 3-летним опытом создания современных, 
+              адаптивных веб-приложений. Я специализируюсь на React и Vue.js, уделяя особое внимание 
+              производительности, доступности и пользовательскому опыту.
             </p>
             <p>
-              My approach combines technical expertise with creative problem-solving to deliver 
-              intuitive digital experiences that meet business objectives and exceed user expectations.
+              Мой подход сочетает техническую экспертизу с творческим решением проблем для создания 
+              интуитивных цифровых решений, которые соответствуют бизнес-целям и превосходят ожидания пользователей.
             </p>
             <p>
-              When I'm not coding, you can find me contributing to open-source projects, 
-              exploring new technologies, or sharing knowledge through tech blogs.
+              Когда я не программирую, вы можете найти меня среди участников open-source проектов, 
+              изучающих новые технологии или делящихся знаниями через технические блоги.
             </p>
           </div>
           
           <div className="skills">
-            <h3>My Skills</h3>
+            <h3>Мои навыки</h3>
             {skills.map((skill, index) => (
               <div key={index} className="skill-item">
                 <div className="skill-info">

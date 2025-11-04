@@ -1,22 +1,22 @@
-# Frontend Developer Portfolio
+# Портфолио Frontend Разработчика
 
-A responsive, fast, and employer-friendly portfolio website for showcasing frontend development skills, projects, and contact information.
+Адаптивный, быстрый и удобный для работодателей сайт-портфолио для демонстрации навыков frontend разработки, проектов и контактной информации.
 
-## Features
+## Особенности
 
-- **Responsive Design**: Works on mobile, tablet, and desktop devices
-- **Modern Tech Stack**: Built with React and Vite for fast performance
-- **Clean Code**: Semantic HTML, organized CSS, and well-structured components
-- **Accessibility**: Basic ARIA attributes, keyboard navigation, and proper contrast
-- **Performance Optimized**: Minified assets and efficient component structure
+- **Адаптивный дизайн**: Работает на мобильных устройствах, планшетах и настольных компьютерах
+- **Современный стек технологий**: Построен с использованием React и Vite для высокой производительности
+- **Чистый код**: Семантический HTML, организованный CSS и хорошо структурированные компоненты
+- **Доступность**: Базовые ARIA атрибуты, навигация с клавиатуры и правильный контраст
+- **Оптимизация производительности**: Минимизированные ресурсы и эффективная структура компонентов
 
-## Tech Stack
+## Стек технологий
 
 - **Frontend**: React (Vite)
-- **Styling**: Plain CSS
-- **Deployment**: Vercel/Netlify/GitHub Pages
+- **Стилизация**: Plain CSS
+- **Деплой**: Vercel/Netlify/GitHub Pages
 
-## Project Structure
+## Структура проекта
 
 ```
 /src
@@ -26,94 +26,94 @@ A responsive, fast, and employer-friendly portfolio website for showcasing front
   /assets
 ```
 
-## Components
+## Компоненты
 
-1. **Header** - Navigation with mobile menu
-2. **Hero** - Introduction section with call-to-action buttons
-3. **About** - Personal information and skills display
-4. **Projects** - Filterable project showcase with tags
-5. **Contact** - Form with validation and social links
-6. **Footer** - Copyright and additional navigation
+1. **Header** - Навигация с мобильным меню
+2. **Hero** - Вводная секция с кнопками вызова
+3. **About** - Личная информация и отображение навыков
+4. **Projects** - Фильтруемая витрина проектов с тегами
+5. **Contact** - Форма с валидацией и ссылками на соцсети
+6. **Footer** - Авторские права и дополнительная навигация
 
-## Getting Started
+## Начало работы
 
-### Prerequisites
+### Предварительные требования
 
 - Node.js (v14 or higher)
 - npm or yarn
 
-### Installation
+### Установка
 
-1. Clone the repository:
+1. Клонируйте репозиторий:
    ```bash
    git clone <repository-url>
    ```
 
-2. Navigate to the project directory:
+2. Перейдите в директорию проекта:
    ```bash
    cd portfolio
    ```
 
-3. Install dependencies:
+3. Установите зависимости:
    ```bash
    npm install
    ```
 
-### Development
+### Разработка
 
-Start the development server:
+Запустите сервер разработки:
 ```bash
 npm run dev
 ```
 
-The application will be available at `http://localhost:5173`
+Приложение будет доступно по адресу `http://localhost:5173`
 
-### Build
+### Сборка
 
-Create a production build:
+Создайте production сборку:
 ```bash
 npm run build
 ```
 
-Preview the production build:
+Предварительный просмотр production сборки:
 ```bash
 npm run preview
 ```
 
-## Deployment
+## Деплой
 
-This project can be deployed to:
+Этот проект можно развернуть на:
 
 - Vercel
 - Netlify
 - GitHub Pages
 
-### Deploy to Vercel
+### Деплой на Vercel
 
-1. Push your code to GitHub
-2. Sign up/in to Vercel
-3. Click "New Project"
-4. Import your GitHub repository
-5. Follow the deployment steps
+1. Запушьте код в GitHub
+2. Зарегистрируйтесь/войдите в Vercel
+3. Нажмите "New Project"
+4. Импортируйте ваш репозиторий GitHub
+5. Следуйте шагам деплоя
 
-### Deploy to Netlify
+### Деплой на Netlify
 
-1. Build your project: `npm run build`
-2. Drag and drop the `dist` folder to Netlify
+1. Соберите проект: `npm run build`
+2. Перетащите папку `dist` в Netlify
 
-### Deploy to GitHub Pages
+### Деплой на GitHub Pages
 
-1. Install the gh-pages package: `npm install gh-pages --save-dev`
-2. Add these scripts to package.json:
+1. Установите пакет gh-pages: `npm install gh-pages --save-dev`
+2. Добавьте эти скрипты в package.json:
    ```json
    "scripts": {
      "predeploy": "npm run build",
      "deploy": "gh-pages -d dist"
    }
    ```
-3. Deploy: `npm run deploy`
+3. Задеплойте: `npm run deploy`
 
-## Requirements Fulfilled
+## Выполненные требования
 
 ✅ Semantic HTML5 markup
 ✅ Plain CSS (no Tailwind)
@@ -128,7 +128,7 @@ This project can be deployed to:
 ✅ At least 3 sample projects
 ✅ Smooth scrolling navigation
 
-## Optional Features (Not Implemented)
+## Дополнительные функции (Не реализованы)
 
 - Dark mode toggle
 - CMS integration
@@ -136,6 +136,6 @@ This project can be deployed to:
 - Unit tests
 - CI/CD pipeline
 
-## License
+## Лицензия
 
 This project is licensed under the MIT License.

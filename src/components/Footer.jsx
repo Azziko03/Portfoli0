@@ -6,7 +6,7 @@ const Footer = () => {
     <footer className="footer">
       <div className="container">
         <div className="footer-content">
-          <p>&copy; {new Date().getFullYear()} John Doe. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Азимбек Толубаев. Все права защищены.</p>
           <div className="footer-links">
             <a href="#home">Home</a>
             <a href="#about">About</a>

@@ -39,20 +39,20 @@ const Contact = () => {
   return (
     <section id="contact" className="contact section">
       <div className="container">
-        <h2 className="section-title">Get In Touch</h2>
+        <h2 className="section-title">Связаться со мной</h2>
         <div className="contact-content">
           <div className="contact-info">
-            <h3>Contact Information</h3>
-            <p>Feel free to reach out if you're looking for a developer, have a question, or just want to connect.</p>
+            <h3>Контактная информация</h3>
+            <p>Свяжитесь со мной, если вы ищете разработчика, у вас есть вопрос или вы просто хотите пообщаться.</p>
             
             <div className="contact-details">
               <div className="contact-item">
-                <h4>Email</h4>
-                <p>john.doe@example.com</p>
+                <h4>Электронная почта</h4>
+                <p>azimbek.tolubaev@example.com</p>
               </div>
               <div className="contact-item">
-                <h4>Location</h4>
-                <p>San Francisco, CA</p>
+                <h4>Местоположение</h4>
+                <p>Бишкек, Кыргызстан</p>
               </div>
             </div>
             
@@ -65,7 +65,7 @@ const Contact = () => {
           
           <form className="contact-form" onSubmit={handleSubmit}>
             <div className="form-group">
-              <label htmlFor="name">Name</label>
+              <label htmlFor="name">Имя</label>
               <input
                 type="text"
                 id="name"
@@ -77,7 +77,7 @@ const Contact = () => {
             </div>
             
             <div className="form-group">
-              <label htmlFor="email">Email</label>
+              <label htmlFor="email">Электронная почта</label>
               <input
                 type="email"
                 id="email"
@@ -89,7 +89,7 @@ const Contact = () => {
             </div>
             
             <div className="form-group">
-              <label htmlFor="message">Message</label>
+              <label htmlFor="message">Сообщение</label>
               <textarea
                 id="message"
                 name="message"
@@ -101,12 +101,12 @@ const Contact = () => {
             </div>
             
             <button type="submit" className="btn" disabled={isSubmitting}>
-              {isSubmitting ? 'Sending...' : 'Send Message'}
+              {isSubmitting ? 'Отправка...' : 'Отправить сообщение'}
             </button>
             
             {submitSuccess && (
               <div className="success-message">
-                Thank you! Your message has been sent successfully.
+                Спасибо! Ваше сообщение успешно отправлено.
               </div>
             )}
           </form>

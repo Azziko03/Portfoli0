@@ -17,15 +17,15 @@ const Header = () => {
       <div className="container">
         <div className="header-content">
           <div className="logo">
-            <h2>Portfolio</h2>
+            <h2>Портфолио</h2>
           </div>
           
           <nav className={`nav ${isMenuOpen ? 'nav-open' : ''}`}>
             <ul className="nav-list">
-              <li><a href="#home" onClick={closeMenu}>Home</a></li>
-              <li><a href="#about" onClick={closeMenu}>About</a></li>
-              <li><a href="#projects" onClick={closeMenu}>Projects</a></li>
-              <li><a href="#contact" onClick={closeMenu}>Contact</a></li>
+              <li><a href="#home" onClick={closeMenu}>Главная</a></li>
+              <li><a href="#about" onClick={closeMenu}>Обо мне</a></li>
+              <li><a href="#projects" onClick={closeMenu}>Проекты</a></li>
+              <li><a href="#contact" onClick={closeMenu}>Контакты</a></li>
             </ul>
           </nav>
           
