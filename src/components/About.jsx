@@ -16,6 +16,9 @@ const About = () => {
       <div className="container">
         <h2 className="section-title">Обо мне</h2>
         <div className="about-content">
+          <div className="about-image">
+            <img src="/src/assets/profile.jpg" alt="Азимбек Толубаев" />
+          </div>
           <div className="about-text">
             <p>
               Я страстный frontend разработчик с более чем 3-летним опытом создания современных, 
