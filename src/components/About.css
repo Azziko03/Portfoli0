@@ -1,6 +1,6 @@
 .about-content {
   display: grid;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: 1fr 1fr;
   gap: 50px;
   align-items: center;
 }
@@ -56,9 +56,5 @@
   .about-content {
     grid-template-columns: 1fr;
     gap: 30px;
-  }
-  
-  .about-image {
-    order: -1;
   }
 }
