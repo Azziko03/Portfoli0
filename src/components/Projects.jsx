@@ -19,7 +19,7 @@ const Projects = () => {
       id: 2,
       title: 'Приложение для управления задачами',
       description: 'Коллаборативное приложение для управления задачами с функцией перетаскивания.',
-      tags: ['Vue.js', 'Vuex', 'Firebase'],
+      tags: ['React', 'Bootstrap', 'Firebase'],
       image: 'https://via.placeholder.com/600x400/1e40af/ffffff?text=Project+2',
       demoUrl: '#',
       codeUrl: '#'
@@ -35,7 +35,7 @@ const Projects = () => {
     }
   ];
 
-  const tags = ['все', 'React', 'Vue.js', 'API', 'Firebase'];
+  const tags = ['все', 'React', 'Bootstrap', 'API', 'Firebase', 'Redux'];
 
   const filteredProjects = filter === 'все' 
     ? projects 

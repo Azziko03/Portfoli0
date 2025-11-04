@@ -6,9 +6,9 @@ const About = () => {
     { name: 'HTML/CSS', level: 90 },
     { name: 'JavaScript', level: 85 },
     { name: 'React', level: 80 },
-    { name: 'Vue.js', level: 70 },
-    { name: 'Node.js', level: 60 },
-    { name: 'UI/UX Design', level: 75 },
+    { name: 'Bootstrap', level: 75 },
+    { name: 'Redux', level: 70 },
+    { name: 'REST API', level: 65 },
   ];
 
   return (
