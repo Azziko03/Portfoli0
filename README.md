@@ -88,6 +88,31 @@ This project can be deployed to:
 - Netlify
 - GitHub Pages
 
+### Deploy to Vercel
+
+1. Push your code to GitHub
+2. Sign up/in to Vercel
+3. Click "New Project"
+4. Import your GitHub repository
+5. Follow the deployment steps
+
+### Deploy to Netlify
+
+1. Build your project: `npm run build`
+2. Drag and drop the `dist` folder to Netlify
+
+### Deploy to GitHub Pages
+
+1. Install the gh-pages package: `npm install gh-pages --save-dev`
+2. Add these scripts to package.json:
+   ```json
+   "scripts": {
+     "predeploy": "npm run build",
+     "deploy": "gh-pages -d dist"
+   }
+   ```
+3. Deploy: `npm run deploy`
+
 ## Requirements Fulfilled
 
 ✅ Semantic HTML5 markup
