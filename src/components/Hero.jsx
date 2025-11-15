@@ -1,5 +1,6 @@
 import React from 'react';
 import './Hero.css';
+import photo from'../assets/photo.jpg'
 
 const Hero = () => {
   return (
@@ -7,7 +8,7 @@ const Hero = () => {
       <div className="container">
         <div className="hero-content">
           <div className="hero-image">
-            <img src="https://media.mate.academy/fit-in/992x992/assets/landings/professionLanding/professionCoverMale.png" alt="Азимбек Толубаев" />
+            <img src={photo} alt="Азимбек Толубаев" />
           </div>
           <h1 className="hero-title">Привет, я <span className="highlight">Азимбек Толубаев</span></h1>
           <h2 className="hero-subtitle">Frontend Разработчик</h2>

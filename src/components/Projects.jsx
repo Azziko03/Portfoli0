@@ -8,34 +8,34 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: 'Панель управления E-commerce',
-      description: 'Комплексная панель для аналитики электронной коммерции с визуализацией данных в реальном времени.',
-      tags: ['React', 'Redux', 'Chart.js'],
-      image: 'https://via.placeholder.com/600x400/2563eb/ffffff?text=Project+1',
-      demoUrl: '#',
-      codeUrl: '#'
+      title: '3D Market',
+      description: 'Интернет-магазин 3D товаров с современным дизайном и функциональностью.',
+      tags: ['React', 'TypeScript', 'Vite'],
+      image: 'https://via.placeholder.com/600x400/2563eb/ffffff?text=3D+Market',
+      demoUrl: 'https://3-d-market-black.vercel.app',
+      codeUrl: 'https://github.com/Azziko03/3D-Market-'
     },
     {
       id: 2,
-      title: 'Приложение для управления задачами',
-      description: 'Коллаборативное приложение для управления задачами с функцией перетаскивания.',
-      tags: ['React', 'Bootstrap', 'Firebase'],
-      image: 'https://via.placeholder.com/600x400/1e40af/ffffff?text=Project+2',
+      title: 'Katana',
+      description: 'Современное веб-приложение с продвинутыми функциями и интуитивным интерфейсом.',
+      tags: ['React', 'API', 'CSS Modules'],
+      image: 'https://via.placeholder.com/600x400/1e40af/ffffff?text=Katana',
       demoUrl: '#',
       codeUrl: '#'
     },
     {
       id: 3,
-      title: 'Приложение прогноза погоды',
-      description: 'Адаптивное приложение погоды с прогнозами на основе местоположения и интерактивными картами.',
-      tags: ['React', 'API', 'Geolocation'],
-      image: 'https://via.placeholder.com/600x400/3b82f6/ffffff?text=Project+3',
+      title: 'Some',
+      description: 'Инновационный проект с уникальными возможностями и современным дизайном.',
+      tags: ['React', 'JavaScript', 'CSS'],
+      image: 'https://via.placeholder.com/600x400/3b82f6/ffffff?text=Some',
       demoUrl: '#',
       codeUrl: '#'
     }
   ];
 
-  const tags = ['все', 'React', 'Bootstrap', 'API', 'Firebase', 'Redux'];
+  const tags = ['все', 'React', 'TypeScript', 'JavaScript', 'API', 'Vite', 'CSS', 'SCSS', 'Chart.js'];
 
   const filteredProjects = filter === 'все' 
     ? projects 

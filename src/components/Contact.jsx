@@ -48,7 +48,7 @@ const Contact = () => {
             <div className="contact-details">
               <div className="contact-item">
                 <h4>Электронная почта</h4>
-                <p>azimbek.tolubaev@example.com</p>
+                <p>tolubaevazimbek@gmail.com</p>
               </div>
               <div className="contact-item">
                 <h4>Местоположение</h4>
@@ -57,9 +57,9 @@ const Contact = () => {
             </div>
             
             <div className="social-links">
-              <a href="#" aria-label="GitHub">GitHub</a>
-              <a href="#" aria-label="LinkedIn">LinkedIn</a>
-              <a href="#" aria-label="Twitter">Twitter</a>
+              <a href="https://github.com/Azziko03" aria-label="GitHub">GitHub</a>
+              <a href="https://t.me/Azziko" aria-label="Telegram">Telegram</a>
+              <a href="https://instagram.com/Tolu6ev__" aria-label="Instagram">Instagram</a>
             </div>
           </div>
           
